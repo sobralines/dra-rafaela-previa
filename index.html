@@ -7,7 +7,7 @@
 <link rel="canonical" href="https://dra.rafaelalamas.com.br/">
 <meta name="theme-color" content="#ffffff">
 <title>Dra. Rafaela Lamas · Médica · Climatério e menopausa em Jundiaí</title>
-<meta name="description" content="Dra. Rafaela Lamas, médica (CRM-SP 145694). Climatério e menopausa, em Jundiaí e por teleconsulta.">
+<meta name="description" content="Dra. Rafaela Lamas, médica (CRM-SP 145694). Climatério e menopausa, consultas presenciais em Jundiaí.">
 <link rel="icon" href="assets/icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -134,12 +134,15 @@ details[open] summary i{rotate:135deg;background:var(--brisa)}
 details p{padding:0 .25rem 1.7rem}
 details[open] p{animation:sobe .5s var(--sai)}
 
-.agenda{background:radial-gradient(80% 100% at 50% 100%,var(--brisa),transparent 70%),var(--nevoa);text-align:center}
-.agenda p{margin-inline:auto}
-.agenda .btn{margin-top:2.2rem}
-address{font-style:normal;margin-top:2.8rem}
-address b{display:block;color:var(--tinta);font-weight:600}
-address a{display:inline-block;padding:.4rem 0}
+.clinica{background:radial-gradient(80% 100% at 50% 100%,var(--brisa),transparent 70%),var(--nevoa)}
+.clinica .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.clinica h3{font-size:1.25rem;margin:2rem 0 .35rem}
+address{font-style:normal}
+.clinica .btn{margin-top:2.2rem}
+.links{display:flex;flex-wrap:wrap;gap:.4rem 1.8rem;margin-top:1.6rem}
+.links a{padding:.4rem 0}
+.mapa{display:block;width:100%;aspect-ratio:4/3;border:0;border-radius:var(--raio);background:var(--ceu);box-shadow:0 34px 60px -34px rgba(15,44,66,.55)}
+@media(max-width:860px){.clinica .w{grid-template-columns:1fr}.mapa{aspect-ratio:1}}
 
 [data-entra]{transition:opacity .8s var(--sai),translate 1.1s var(--sai),scale 1s var(--sai);transition-delay:var(--d,0s)}
 [data-entra].fora{opacity:0;translate:var(--de,0 34px);scale:var(--s,1)}
@@ -171,8 +174,8 @@ if (location.hostname === 'dra.rafaelalamas.com.br') {
     <nav aria-label="Seções">
       <a href="#sinto">O que você sente</a>
       <a href="#sobre">Sobre</a>
-      <a href="#agenda">Onde atendo</a>
-      <a class="btn" href="https://wa.me/5511910059895?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta.">Agendar consulta</a>
+      <a href="#clinica">A clínica</a>
+      <a class="btn" href="https://wa.me/5511910059895?text=Ol%C3%A1!%20Vim%20do%20site%20da%20Dra.%20Rafaela%20e%20gostaria%20de%20agendar%20uma%20consulta.">Agendar consulta</a>
     </nav>
   </div>
 </header>
@@ -183,8 +186,8 @@ if (location.hostname === 'dra.rafaelalamas.com.br') {
   <div class="w">
     <div>
       <h1>Algo mudou no seu corpo <em>depois dos 40?</em></h1>
-      <p>Climatério e menopausa com um olhar atento, em Jundiaí e online.</p>
-      <div class="acoes"><a class="btn" href="https://wa.me/5511910059895?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta.">Agendar consulta</a></div>
+      <p>Climatério e menopausa com um olhar atento, em Jundiaí.</p>
+      <div class="acoes"><a class="btn" href="https://wa.me/5511910059895?text=Ol%C3%A1!%20Vim%20do%20site%20da%20Dra.%20Rafaela%20e%20gostaria%20de%20agendar%20uma%20consulta.">Agendar consulta</a></div>
     </div>
     <figure>
       <svg class="flor" viewBox="-100 -100 200 200" aria-hidden="true"><g>
@@ -218,9 +221,9 @@ if (location.hostname === 'dra.rafaelalamas.com.br') {
       </div>
     </fieldset>
     <div class="conversa">
-      <p class="balao" id="balao" aria-live="polite">Olá! Vim do site e gostaria de agendar uma consulta.</p>
-      <a class="btn" id="enviar" href="https://wa.me/5511910059895?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta.">Abrir no WhatsApp</a>
-      <p class="nota">Não é diagnóstico. Nada sai daqui sem você apertar enviar.</p>
+      <p class="balao" id="balao" aria-live="polite">Olá! Vim do site da Dra. Rafaela e gostaria de agendar uma consulta.</p>
+      <a class="btn" id="enviar" href="https://wa.me/5511910059895?text=Ol%C3%A1!%20Vim%20do%20site%20da%20Dra.%20Rafaela%20e%20gostaria%20de%20agendar%20uma%20consulta.">Abrir no WhatsApp</a>
+      <p class="nota">Não é diagnóstico. A mensagem vai para o WhatsApp da clínica, só quando você apertar enviar.</p>
     </div>
   </div>
 </section>
@@ -246,6 +249,7 @@ if (location.hostname === 'dra.rafaelalamas.com.br') {
       <h2>Prazer, <em>Rafaela</em></h2>
       <p class="crm">Médica · CRM-SP 145694</p>
       <p>Pós-graduada em Medicina Funcional Integrativa pela Academia Brasileira de Medicina Funcional Integrativa, NÃO ESPECIALISTA.</p>
+      <p>Consultas presenciais na <a href="#clinica">Clínica Wissence</a>, em Jundiaí.</p>
       <p><a href="https://www.instagram.com/dra.rafaelalamas">@dra.rafaelalamas</a></p>
     </div>
   </div>
@@ -261,12 +265,20 @@ if (location.hostname === 'dra.rafaelalamas.com.br') {
   </div>
 </section>
 
-<section class="agenda" id="agenda">
+<!-- Dados da clínica conferidos em wissence.com.br em 16/12/2026 -->
+<section class="clinica" id="clinica">
   <div class="w">
-    <h2 data-entra>Onde <em>eu atendo</em></h2>
-    <p data-entra style="--d:.1s">Dias, horários e planos aceitos são confirmados pelo WhatsApp.</p>
-    <a class="btn" href="https://wa.me/5511910059895?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20saber%20os%20dias%2C%20hor%C3%A1rios%20e%20planos%20aceitos.">Perguntar dias e horários</a>
-    <address><b>Clínica Wissence, Jundiaí, e teleconsulta</b>Rua Rangel Pestana, 465, Centro, 13201&#8209;000<br><a href="https://www.google.com/maps/search/?api=1&amp;query=-23.1963463,-46.910511">Abrir no mapa</a></address>
+    <div data-entra>
+      <h2>Clínica <em>Wissence</em></h2>
+      <p>É onde eu atendo, no Centro de Jundiaí. Uma clínica de medicina preventiva e integrativa.</p>
+      <h3>Endereço</h3>
+      <address>Rua Rangel Pestana, 465, Centro, Jundiaí-SP, 13201&#8209;000</address>
+      <h3>Funcionamento da clínica</h3>
+      <p>Segunda a sexta, das 8h às 19h. Sábado, das 8h às 12h.</p>
+      <a class="btn" href="https://wa.me/5511910059895?text=Ol%C3%A1!%20Vim%20do%20site%20da%20Dra.%20Rafaela%20e%20gostaria%20de%20saber%20os%20dias%20e%20hor%C3%A1rios%20de%20consulta.">Perguntar dias e horários</a>
+      <p class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=-23.1963463,-46.910511">Abrir no mapa</a><a href="https://wissence.com.br/">Site da clínica</a><a href="https://www.instagram.com/clinicawissence/">Instagram da clínica</a></p>
+    </div>
+    <iframe class="mapa" data-entra style="--d:.15s" title="Mapa: Clínica Wissence, Rua Rangel Pestana, 465, Jundiaí" src="https://www.google.com/maps?q=Rua+Rangel+Pestana,+465,+Centro,+Jundia%C3%AD+-+SP,+13201-000&amp;hl=pt-BR&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
   </div>
 </section>
 
@@ -274,13 +286,13 @@ if (location.hostname === 'dra.rafaelalamas.com.br') {
 
 <footer>
   <div class="w">
-    <p>Dra. Rafaela Lamas · Médica · CRM-SP 145694 · Jundiaí-SP</p>
+    <p>Dra. Rafaela Lamas · Médica · CRM-SP 145694 · Clínica Wissence, Jundiaí-SP</p>
     <p>As informações deste site não substituem a consulta médica.</p>
     <p><a href="tel:+5511910059895">(11) 91005-9895</a><a href="https://www.instagram.com/dra.rafaelalamas">Instagram</a><a href="https://www.facebook.com/profile.php?id=61550978275618">Facebook</a></p>
   </div>
 </footer>
 
-<a class="btn barra" href="https://wa.me/5511910059895?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta.">Agendar consulta</a>
+<a class="btn barra" href="https://wa.me/5511910059895?text=Ol%C3%A1!%20Vim%20do%20site%20da%20Dra.%20Rafaela%20e%20gostaria%20de%20agendar%20uma%20consulta.">Agendar consulta</a>
 
 <script>
 // Monta a mensagem do WhatsApp com o que foi marcado.
@@ -289,8 +301,8 @@ function montar() {
   const v = [...bolhas.querySelectorAll('input:checked')].map(i => i.value);
   const lista = v.length > 1 ? v.slice(0, -1).join(', ') + ' e ' + v.at(-1) : v[0];
   const msg = v.length
-    ? `Olá! Vim do site e gostaria de agendar uma consulta. Quero conversar sobre ${lista}.`
-    : 'Olá! Vim do site e gostaria de agendar uma consulta.';
+    ? `Olá! Vim do site da Dra. Rafaela e gostaria de agendar uma consulta. Quero conversar sobre ${lista}.`
+    : 'Olá! Vim do site da Dra. Rafaela e gostaria de agendar uma consulta.';
   balao.textContent = msg;
   enviar.href = 'https://wa.me/5511910059895?text=' + encodeURIComponent(msg);
 }
