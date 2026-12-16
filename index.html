@@ -118,29 +118,11 @@ dt{color:var(--tinta);font-weight:600}
 @media(max-width:860px){.sobre .w{grid-template-columns:1fr}.duo{padding-bottom:2.5rem}}
 @media(max-width:480px){dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:.8rem}}
 
-.agenda h2{margin-bottom:1.6rem}
-.modo{display:inline-flex;background:var(--nevoa);border-radius:99px;padding:5px;margin-bottom:2rem}
-.modo label{cursor:pointer}
-.modo input{position:absolute;opacity:0;width:1px}
-.modo span{display:block;padding:.7rem 1.5rem;border-radius:99px;font-weight:500;color:var(--tinta)}
-.modo input:checked+span{background:#fff;box-shadow:0 8px 18px -10px rgba(24,77,108,.45)}
-.semana{display:grid;grid-template-columns:repeat(5,1fr);gap:.7rem;list-style:none}
-.semana li{border-radius:20px;border:1px solid var(--linha);padding:1.1rem;min-height:9.5rem;font-variant-numeric:tabular-nums}
-.semana b{display:block;font:500 1.15rem var(--titulo);color:var(--tinta);margin-bottom:.7rem}
-.semana i{font-style:normal;display:block;color:var(--tinta);white-space:nowrap}
-.semana .vazio{display:block;font-size:.9rem}
-.semana .tem{background:var(--ceu);border-color:var(--ceu)}
-.onl{display:none!important}
-.agenda:has(#m-online:checked) .onl{display:block!important}
-.agenda:has(#m-online:checked) .pre{display:none!important}
-.agenda:has(#m-online:checked) li.on-tem{background:var(--ceu);border-color:var(--ceu)}
-.agenda:has(#m-online:checked) li.pre-tem:not(.on-tem){background:none;border-color:var(--linha)}
-@media(max-width:700px){.semana{grid-template-columns:1fr}.semana li{display:grid;grid-template-columns:5.5rem 1fr;min-height:0;padding:.85rem 1.1rem;align-items:center}.semana b{margin:0}}
 .local{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.5rem 3rem;margin-top:2.2rem;padding-top:2rem;border-top:1px solid var(--linha)}
 address{font-style:normal}
 address b{display:block;color:var(--tinta)}
-.plano{display:flex;align-items:center;gap:.9rem;font-size:.92rem}
-.plano img{width:170px;height:auto}
+/* Só na prévia: apagar a linha e o parágrafo quando ela confirmar. */
+.confirmar{max-width:none;margin-top:2rem;padding:1rem 1.25rem;border:1px dashed var(--azul);border-radius:18px;font-size:.92rem;color:var(--tinta)}
 
 .fim{background:radial-gradient(70% 110% at 50% 100%,var(--brisa),transparent 75%),var(--nevoa);text-align:center}
 .fim p{margin:0 auto 2rem}
@@ -163,7 +145,7 @@ footer a{display:inline-block;padding:.5rem .7rem}
     <nav aria-label="Seções">
       <a href="#sinto">O que você sente</a>
       <a href="#sobre">Sobre</a>
-      <a href="#agenda">Onde e quando</a>
+      <a href="#agenda">Onde atendo</a>
       <a class="btn" data-zap href="https://wa.me/5511910059895?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta.">Agendar consulta</a>
     </nav>
   </div>
@@ -178,7 +160,7 @@ footer a{display:inline-block;padding:.5rem .7rem}
       <p>Atendo principalmente mulheres que estão passando pelo climatério e pela menopausa. Se você sente que algo mudou e quer um olhar mais atento, conte comigo.</p>
       <div class="acoes">
         <a class="btn" href="https://wa.me/5511910059895?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta.">Agendar consulta</a>
-        <a class="mais" href="#agenda">Ver dias e horários</a>
+        <a class="mais" href="#agenda">Onde atendo</a>
       </div>
     </div>
     <figure>
@@ -262,23 +244,13 @@ footer a{display:inline-block;padding:.5rem .7rem}
 
 <section class="agenda" id="agenda">
   <div class="w">
-    <h2>Onde e quando eu atendo</h2>
-    <div class="modo" role="radiogroup" aria-label="Tipo de consulta">
-      <label><input type="radio" name="modo" id="m-presencial" checked><span>Presencial</span></label>
-      <label><input type="radio" name="modo" id="m-online"><span>Online</span></label>
-    </div>
-    <ul class="semana">
-      <li><b>Segunda</b><span class="vazio">Sem agenda</span></li>
-      <li class="tem pre-tem on-tem"><b>Terça</b><span><i>8h às 12h</i><i>14h30 às 18h30</i></span></li>
-      <li><b>Quarta</b><span class="vazio">Sem agenda</span></li>
-      <li class="on-tem"><b>Quinta</b><span class="vazio pre">Sem agenda</span><i class="onl">9h às 10h</i></li>
-      <li class="on-tem"><b>Sexta</b><span class="vazio pre">Sem agenda</span><i class="onl">9h30 às 10h30</i></li>
-    </ul>
+    <h2>Onde eu atendo</h2>
+    <p>Em Jundiaí, presencialmente, e também por teleconsulta. Dias, horários e planos aceitos são confirmados pelo WhatsApp.</p>
     <div class="local">
       <address><b>Clínica Wissence</b>Rua Rangel Pestana, 465, Centro, Jundiaí-SP, 13201-000<br><a class="mais" href="https://www.google.com/maps/search/?api=1&amp;query=-23.1963463,-46.910511">Abrir no mapa</a></address>
-      <div class="plano"><span>Plano aceito</span><img src="assets/concard.png" alt="Concard" width="1000" height="160"></div>
-      <a class="btn" href="https://www.doctoralia.com.br/rafaela-lamas/generalista/jundiai">Abrir agenda no Doctoralia</a>
+      <a class="btn" href="https://wa.me/5511910059895?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20saber%20os%20dias%2C%20hor%C3%A1rios%20e%20planos%20aceitos.">Perguntar dias e horários</a>
     </div>
+    <p class="confirmar"><b>Prévia, a confirmar com a Dra. Rafaela:</b> dias e horários atuais, planos ou convênios aceitos, se a agenda do Doctoralia segue em uso, endereço da clínica, teleconsulta e número de WhatsApp.</p>
   </div>
 </section>
 
